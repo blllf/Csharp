@@ -80,6 +80,9 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Base\Generic\ICreationObject.cs" />
+    <Compile Include="Base\Generic\Operator.cs" />
+    <Compile Include="Base\Generic\User.cs" />
     <Compile Include="Base\StringDemo.cs" />
     <Compile Include="Base\Time\DateTimeDemo01.cs" />
     <Compile Include="Delegate\delegate1.cs" />
